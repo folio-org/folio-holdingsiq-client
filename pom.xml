@@ -19,9 +19,9 @@
   </licenses>
 
   <properties>
-    <vertx.version>5.2.4</vertx.version>
+    <vertx.version>5.2.5</vertx.version>
     <lombok.version>1.18.48</lombok.version>
-    <jackson.version>2.23.0</jackson.version>
+    <jackson.version>2.23.1</jackson.version>
     <commons-validator.version>1.11.0</commons-validator.version>
     <log4j.version>2.26.1</log4j.version>
     <commons-collections4.version>4.6.0</commons-collections4.version>
@@ -37,7 +37,7 @@
     <!-- Test dependencies versions   -->
     <junit.version>6.1.3</junit.version>
     <mockito.version>5.25.0</mockito.version>
-    <wiremock.version>3.13.2</wiremock.version>
+    <wiremock.version>3.13.3</wiremock.version>
     <awaitility.version>4.4.0</awaitility.version>
 
     <!-- Plugin versions   -->
